@@ -6,16 +6,18 @@
   ],
   "cover": "/img/uploads/associates-in-behavioral-health-pllc.jpg",
   "page": true,
-  "role": [],
+  "role": [
+    "Brand Designer"
+  ],
   "studio": "UX Mind",
   "year": "2026",
   "scope": [
-    "Discovery",
-    "Logo",
-    "Key of visual",
-    "Tone of voice"
+    "Brand"
   ],
-  "industry": [],
+  "industry": [
+    "Healthcare",
+    "Mental Health"
+  ],
   "links": [
     {
       "label": "abhseattle.com",
