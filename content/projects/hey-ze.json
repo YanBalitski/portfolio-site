@@ -6,16 +6,26 @@
   ],
   "cover": "/img/uploads/hey·zé-design-for-a-soft-skincare-line.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "Brand",
+    "Web"
+  ],
   "studio": "DIGI.CO",
   "year": "2026",
   "scope": [
-    "Branding",
-    "Packaging Design",
-    "Website"
+    "Brand",
+    "Web"
   ],
-  "industry": [],
-  "links": [],
+  "industry": [
+    "Beauty & Skincare",
+    "Cosmetics"
+  ],
+  "links": [
+    {
+      "url": "https://dribbble.com/shots/27952402-Hey-Z-Skincare-Beauty-E-commerce-Website-Design",
+      "label": "dribbble shot"
+    }
+  ],
   "blocks": [
     {
       "type": "wide",
