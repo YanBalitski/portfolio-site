@@ -6,14 +6,18 @@
   ],
   "cover": "/img/uploads/vault-wealth-management-dashboard.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "UX/UI Designer"
+  ],
   "studio": "DIGI.CO",
   "year": "2026",
   "scope": [
-    "SaaS Design",
-    "Animation"
+    "Web"
   ],
-  "industry": [],
+  "industry": [
+    "Fintech",
+    "Wealth Management"
+  ],
   "links": [],
   "blocks": [
     {
