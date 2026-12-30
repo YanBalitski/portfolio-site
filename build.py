@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the site into dist/ from content/ (edited through /admin). No dependencies."""
-import glob, html, json, os, re, shutil, subprocess
+import glob, html, json, os, re, shutil
 from urllib.parse import quote
 
 SITE = json.load(open('content/site.json', encoding='utf-8'))
@@ -12,27 +12,15 @@ for path in glob.glob('content/projects/*.json'):
 PROJECTS.sort(key=lambda p: (p.get('order') or 999, p.get('title', '')))
 
 
-# ---- videos: re-encoded to a light mp4 with a poster frame; skipped when ffmpeg is not installed ----
-def optimize_videos():
-    if not shutil.which('ffmpeg') or not shutil.which('ffprobe'):
-        print('video optimizer: ffmpeg not found, skipped')
-        return
-    for f in sorted(glob.glob('img/uploads/*')):
-        base, ext = os.path.splitext(f)
-        if ext.lower() not in ('.mp4', '.webm', '.mov', '.m4v', '.mkv'):
-            continue
-        out = base + '.mp4'
-        if ext.lower() != '.mp4' or os.path.getsize(f) > 24_000_000:
-            tmp = base + '.opt.mp4'
-            r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f, '-an', '-vf', "scale='min(1200,iw)':-2,fps=30",
-                                '-c:v', 'libx264', '-crf', '27', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', tmp],
-                               stdin=subprocess.DEVNULL)
-            if r.returncode == 0:
-                os.replace(tmp, out)
-        poster = base + '.poster.webp'
-        if os.path.exists(out) and not os.path.exists(poster):
-            subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', '0.1', '-i', out, '-frames:v', '1', poster],
-                           stdin=subprocess.DEVNULL)
+# Uploaded pictures and videos are published exactly as they were uploaded: never convert or recompress them.
+# Cloudflare Pages (the admin copy) refuses files over 25 MiB, so that copy takes them from the public site.
+ON_CLOUDFLARE = bool(os.environ.get('CF_PAGES'))
+CLOUDFLARE_LIMIT = 25 * 1024 * 1024
+PUBLIC_URL = 'https://yanbalitski.github.io/portfolio-site/'
+
+
+def too_big(path):
+    return ON_CLOUDFLARE and os.path.isfile(path) and os.path.getsize(path) > CLOUDFLARE_LIMIT
 
 
 # ---- helpers ----
@@ -46,7 +34,10 @@ def lines(items):
 
 def url(path):
     """A path from the admin ("/img/uploads/x.webp") as a relative address."""
-    return esc(quote(path.lstrip('/'))) if path else ''
+    if not path:
+        return ''
+    local = path.lstrip('/')
+    return esc((PUBLIC_URL if too_big(local) else '') + quote(local))
 
 
 def img(path, alt='', lazy=True, cls=''):
@@ -262,8 +253,10 @@ def about():
     {avatar(data.get("portrait"), "avatar--big")}
     <div class="about__content">
 {"".join(blocks)}    </div>
-    {skills()}
-    {experience()}
+    <div class="about__aside">
+      {skills()}
+      {experience()}
+    </div>
   </main>
 '''
     return page(f'About — {SITE["name"]}', body, 'about', 'page-about')
@@ -288,7 +281,6 @@ def not_found():
 
 
 def build():
-    optimize_videos()
     shutil.rmtree('dist', ignore_errors=True)
     for folder in ('assets', 'img', 'admin'):
         shutil.copytree(folder, f'dist/{folder}')
@@ -302,9 +294,9 @@ def build():
     origin = (os.environ.get('SITE_URL') or os.environ.get('CF_PAGES_URL') or 'http://localhost:8000').rstrip('/')
     config = open('admin/config.yml', encoding='utf-8').read().replace('__SITE_URL__', origin)
     open('dist/admin/config.yml', 'w', encoding='utf-8').write(config)
-    too_big = [f for f in glob.glob('dist/img/**/*', recursive=True) if os.path.isfile(f) and os.path.getsize(f) > 25 * 1024 * 1024]
-    if too_big:
-        print('WARNING, larger than 25 MB (Cloudflare will refuse):', too_big)
+    for f in glob.glob('dist/img/**/*', recursive=True):
+        if too_big(f):
+            os.remove(f)
     print(f'built {len(pages)} pages, {len(PROJECTS)} cards')
 
 
