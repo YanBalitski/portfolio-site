@@ -1,0 +1,46 @@
+{
+  "title": "Orbit - Satellite Fleet Operations Dashboard",
+  "order": 13,
+  "tags": [
+    "Concept"
+  ],
+  "cover": "/img/uploads/orbit-satellite-fleet-operations-dashboard.webp",
+  "page": true,
+  "role": [],
+  "studio": "DIGI.CO",
+  "year": "2026",
+  "scope": [
+    "Creating an idea",
+    "SaaS Design",
+    "Animation"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "dribbble shot",
+      "url": "https://dribbble.com/shots/27900326-Orbit-Satellite-Fleet-Operations-Dashboard"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "video": "/img/uploads/1-video-orbit.mp4"
+    },
+    {
+      "type": "text",
+      "text": "Orbit is a concept for a satellite fleet operations platform, created as a design exploration and not tied to any existing company. The main screen shows the whole constellation at once: live links, upcoming passes, signal quality and downlink capacity."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/2-orbit.webp"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/3-orbit.webp"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/4-orbit.webp"
+    }
+  ]
+}

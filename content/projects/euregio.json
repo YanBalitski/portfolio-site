@@ -1,0 +1,79 @@
+{
+  "title": "Euregio Academy Bundesverband e.V.",
+  "order": 9,
+  "tags": [
+    "Brand"
+  ],
+  "cover": "/img/uploads/euregio-academy-bundesverband-e.v..jpg",
+  "page": true,
+  "role": [],
+  "studio": "UX Mind",
+  "year": "2025",
+  "scope": [
+    "Discovery",
+    "Logo",
+    "Key of visual",
+    "Tone of voice"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "euregio-bundesverband.org",
+      "url": "https://euregio-bundesverband.org/de"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "image": "/img/uploads/01-euregio.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Euregio Akademie Bundesverband is a German association supporting people with disabilities and those who care for them. The client came to update its symbol, originally a medical snake, and build a new identity around it. Among the new concepts, I proposed a chamomile flower and a broader rethink of the brand, which the client embraced enthusiastically.\n\nThe chamomile conveys family, love and tenderness. Its missing petals refer to people with disabilities, while its elements form a human figure and the letter E for Euregio."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/02-euregio.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/03-euregio.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/04-euregio.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Create design concepts for a logo and expand it into a brand system."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/05-euregio.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/06-euregio.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/07-euregio.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/08-euregio.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/09-euregio.jpg"
+    },
+    {
+      "type": "text",
+      "text": "The project transformed a conventional medical association into a warm, human-centered identity with a story of its own. The new symbol became the foundation for the visual language and a cheerful, approachable tone of voice, giving Euregio a consistent way to connect with members and partners."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/10-euregio.jpg"
+    }
+  ]
+}

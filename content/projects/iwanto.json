@@ -1,0 +1,101 @@
+{
+  "title": "Iwanto - Design agency",
+  "order": 3,
+  "tags": [
+    "UI/UX",
+    "Web",
+    "Brand"
+  ],
+  "cover": "/img/uploads/iwanto--design-agency.webp",
+  "page": true,
+  "role": [],
+  "studio": "UX Mind",
+  "year": "2025",
+  "scope": [
+    "Naming",
+    "Logo",
+    "Key of visual",
+    "Website design"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "iwanto.vercel.app",
+      "url": "https://iwanto.vercel.app/"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "video": "/img/uploads/01iwanto.mp4"
+    },
+    {
+      "type": "text",
+      "text": "Iwanto is a dynamically developing creative design agency that works with clients from the USA and Europe. Specializes in creating indentical designs for brands and digital products."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/03iwanto.jpg"
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/02iwanto.mp4"
+    },
+    {
+      "type": "wide",
+      "video": "/img/uploads/04iwanto.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/05iwanto.jpg"
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/06iwanto.mp4"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/07iwanto.jpg"
+    },
+    {
+      "type": "text",
+      "text": "The full cycle of creating a brand identity, from the name and visual language to the tone of voice. Website design and component design."
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/08iwanto.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/09iwanto.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/10iwanto.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/11iwanto.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/12iwanto.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Iwanto gained a distinctive, cohesive identity that carries its bold character from the name and animated logo to the website. The flexible system works across formats, from favicons and avatars to brand materials, and its guidelines give the agency a solid foundation to expand the brand."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/13iwanto.jpg"
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/14iwanto.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/15iwanto.jpg"
+    }
+  ]
+}

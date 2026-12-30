@@ -1,0 +1,91 @@
+{
+  "title": "AgaveSkool - Agave Spirits Database",
+  "order": 2,
+  "tags": [
+    "UI/UX",
+    "Web"
+  ],
+  "cover": "/img/uploads/agaveskool-agave-spirits-database.webp",
+  "page": true,
+  "role": [],
+  "studio": "UX Mind",
+  "year": "2026",
+  "scope": [
+    "Discovery",
+    "Website redesign",
+    "Mobile version"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "agaveskool.com",
+      "url": "https://agaveskool.com/"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "video": "/img/uploads/1-agaveskool.mp4"
+    },
+    {
+      "type": "text",
+      "text": "AgaveSkool is a platform for discovering agave spirits and learning how to enjoy them, with a catalog of labels and brands, community reviews and video education. The client needed a clear, premium redesign of an existing site with monetization built in."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/2-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/3-agaveskool-video.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/4-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/5-agaveskool.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/6-agaveskool.jpg"
+    },
+    {
+      "type": "text",
+      "text": "I covered the full design cycle, from UX review to desktop and mobile UI, a design system and developer documentation."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/7-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/8-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/9-agaveskool.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/10-agaveskool.jpg"
+    },
+    {
+      "type": "text",
+      "text": "According to the founders' studio, Mako Digital, the launched platform shows +200% organic traffic, +150% event signups and 8,800+ labels catalogued. These results belong to the whole product, not to design alone."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/11-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/12-agaveskool.jpg"
+    },
+    {
+      "type": "wide",
+      "video": "/img/uploads/13-agaveskool.mp4"
+    }
+  ]
+}

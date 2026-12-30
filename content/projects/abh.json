@@ -1,0 +1,79 @@
+{
+  "title": "Associates in Behavioral Health, PLLC",
+  "order": 6,
+  "tags": [
+    "Brand"
+  ],
+  "cover": "/img/uploads/associates-in-behavioral-health-pllc.jpg",
+  "page": true,
+  "role": [],
+  "studio": "UX Mind",
+  "year": "2026",
+  "scope": [
+    "Discovery",
+    "Logo",
+    "Key of visual",
+    "Tone of voice"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "abhseattle.com",
+      "url": "https://abhseattle.com/"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "image": "/img/uploads/01-abh.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Associates in Behavioral Health is a Seattle-based association of independent mental health practitioners, founded in 1992. The goal was to create a cohesive identity that brings independent specialists together while preserving their individuality."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/02-abh.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/03-abh.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/04-abh.jpg"
+    },
+    {
+      "type": "text",
+      "text": "I developed the brand concept, logo and visual identity based on the metaphor of a grove: independent trees sharing common roots. I extended the concept into a visual system and created brand guidelines."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/05-abh.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/06-abh.jpg"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/07-abh.jpg"
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/08-abh.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/09-abh.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Created a cohesive identity built around the idea of shared roots and individual growth. The brand guidelines became the foundation for future digital applications, including a website developed by the client's team."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/10-abh.jpg"
+    }
+  ]
+}

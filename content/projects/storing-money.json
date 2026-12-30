@@ -1,0 +1,40 @@
+{
+  "title": "Storing Money and Executing Transaction",
+  "order": 12,
+  "tags": [
+    "Concept"
+  ],
+  "cover": "/img/uploads/storing-money-and-executing-transaction.webp",
+  "page": true,
+  "role": [],
+  "studio": "At home",
+  "year": "2026",
+  "scope": [
+    "Mobile app design"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "dribbble shot",
+      "url": "https://dribbble.com/shots/27331848-Storing-money-and-executing-transaction-Mobile-app-design"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "image": "/img/uploads/1-storing-money-app.webp"
+    },
+    {
+      "type": "text",
+      "text": "I’ve been noticing that mobile apps in the finance world are starting to feel kind of faceless and all the same. Everyone’s so focused on standardizing everything, but honestly? I think that’s totally the wrong approach. So yeah, this concept was born out of that. Bold moves in a space where pretty much everyone’s too scared to step out of line."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/2-storing-money-app.webp"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/79910acf055098af9d75f6340e7fe993.webp"
+    }
+  ]
+}

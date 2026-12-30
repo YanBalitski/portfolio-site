@@ -1,0 +1,40 @@
+{
+  "title": "Sentine - Fraud Detection Dashboard",
+  "order": 11,
+  "tags": [
+    "Concept"
+  ],
+  "cover": "/img/uploads/sentine-fraud-detection-dashboard.webp",
+  "page": true,
+  "role": [],
+  "studio": "DIGI.CO",
+  "year": "2026",
+  "scope": [
+    "SaaS Design",
+    "Animation"
+  ],
+  "industry": [],
+  "links": [],
+  "blocks": [
+    {
+      "type": "wide",
+      "video": "/img/uploads/video-sentinel-shot.mp4"
+    },
+    {
+      "type": "text",
+      "text": "Sentinel is a concept for a fraud monitoring platform for payments teams, not an existing product. The main screen turns 4.80M daily transactions into a field of dots, so a huge volume of data reads as a clear picture. Hovering over a dot opens a short summary of that group: status, value, channel, rule and risk score. Outcomes, a review queue and three charts explain the rest of the story, and all numbers add up."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/2-sentinel.webp"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/3-sentinel.webp"
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/4-sentinel.webp"
+    }
+  ]
+}

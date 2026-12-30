@@ -1,0 +1,95 @@
+{
+  "name": "Yan Balitski",
+  "title": "Yan Balitski",
+  "description": "Yan Balitski - UX/UI | Brand | product designer from Minsk, Belarus. Digital products and brands.",
+  "status": "Open to work",
+  "avatar": "/img/portrait.webp",
+  "heading": "A designer who creates products and brands from scratch, with care for how they work and how they make people feel",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/yan-balitski-09b9761b6/",
+    "email": "yanbalitski@gmail.com",
+    "telegram": "https://t.me/yanicymi",
+    "cv": "https://drive.google.com/file/d/1jg9QIeXs9Uhq50YJ7F5W2WKywPwnFWYR/view?usp=sharing"
+  },
+  "skills_title": "Skills & Specializations",
+  "skills": [
+    "UI/UX Design",
+    "Graphic Design",
+    "Brand Design",
+    "Web Design",
+    "Mobile Design",
+    "Design Systems",
+    "Team Management"
+  ],
+  "jobs": [
+    {
+      "logo": "/img/logo-imedia.webp",
+      "company": "iMedia SLTNS",
+      "role": "UX/UI | Graphic Designer",
+      "dates": "2021 - 2022"
+    },
+    {
+      "logo": "/img/logo-uxmind.webp",
+      "company": "UX MIND",
+      "role": "UX/UI | Brand Designer",
+      "dates": "2022 - 2026"
+    },
+    {
+      "logo": "/img/logo-selfemployment.webp",
+      "company": "Self-employment",
+      "role": "Independent Designer",
+      "dates": "Present"
+    }
+  ],
+  "about": {
+    "portrait": "/img/portrait.webp",
+    "sections": [
+      {
+        "title": "My past",
+        "icon": "ease",
+        "text": "I've spent the past six years designing digital products and building brands, but my path here wasn't a straight line: I’ve worked as a lawyer, a physical education teacher, and a pizza delivery guy.",
+        "photos": []
+      },
+      {
+        "title": "My vision",
+        "icon": "eye",
+        "text": "I believe good design comes from loving what you do and caring about the people you do it for.",
+        "photos": []
+      },
+      {
+        "title": "Outside of design",
+        "icon": "walk",
+        "text": "You'll find me at the gym, exploring new places down to the smallest detail, spending time with my wife walking my Chihuahua, Bonya, or reading a book I know nothing about.",
+        "photos": [
+          "/img/uploads/01.webp",
+          "/img/uploads/04.webp"
+        ]
+      }
+    ]
+  },
+  "notfound": {
+    "avatar": "/img/portrait.webp",
+    "text": "Frame 404 not found. Looks like this one didn't make it into the final design. There's more to explore on the homepage.",
+    "button": "Back to homepage"
+  },
+  "loader_phrases": [
+    "Drawing icons",
+    "Writing copy",
+    "Getting creative",
+    "Animating",
+    "Pixel pushing",
+    "UX tuning",
+    "Kerning debates",
+    "Pixel nudging",
+    "Rounding corners",
+    "Layer naming",
+    "Spacing fixes",
+    "Button testing",
+    "Micro-polish",
+    "Fine-tuning",
+    "System cleanup",
+    "Contrast checks",
+    "Coffee break",
+    "Adding magic"
+  ]
+}

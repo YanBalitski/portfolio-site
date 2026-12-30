@@ -1,0 +1,125 @@
+# Decap CMS. __SITE_URL__ is filled in by build.py.
+backend:
+  name: github
+  repo: YanBalitski/portfolio-site
+  branch: main
+  base_url: __SITE_URL__
+  auth_endpoint: api/auth
+local_backend: true
+locale: ru
+media_folder: img/uploads
+public_folder: /img/uploads
+site_url: __SITE_URL__
+display_url: __SITE_URL__
+show_preview_links: false
+slug: {encoding: ascii, clean_accents: true}
+
+collections:
+  - name: projects
+    label: "Кейсы"
+    label_singular: "кейс"
+    folder: content/projects
+    extension: json
+    format: json
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [order, title]
+    summary: "{{order}}. {{title}}"
+    fields:
+      - {label: "Название", name: title, widget: string}
+      - {label: "Место на главной (1 = первый)", name: order, widget: number, value_type: int, min: 1, default: 1}
+      - {label: "Теги на карточке", name: tags, widget: list, field: {label: "Тег", name: tag, widget: string}, required: false}
+      - {label: "Обложка (377 x 280)", name: cover, widget: image, required: false}
+      - {label: "Открывать страницу кейса", name: page, widget: boolean, default: false, hint: "Выключено: карточка без ссылки."}
+      - {label: "Роль", name: role, widget: list, field: {label: "Строка", name: item, widget: string}, required: false}
+      - {label: "Студия (Where)", name: studio, widget: string, required: false}
+      - {label: "Год (When)", name: year, widget: string, required: false}
+      - {label: "Scope", name: scope, widget: list, field: {label: "Строка", name: item, widget: string}, required: false}
+      - {label: "Индустрия", name: industry, widget: list, field: {label: "Строка", name: item, widget: string}, required: false}
+      - label: "Ссылки"
+        name: links
+        widget: list
+        required: false
+        fields:
+          - {label: "Текст ссылки", name: label, widget: string}
+          - {label: "Адрес", name: url, widget: string}
+      - label: "Страница кейса: блоки сверху вниз"
+        label_singular: "блок"
+        name: blocks
+        widget: list
+        required: false
+        types:
+          - label: "Широкая картинка или видео"
+            name: wide
+            widget: object
+            fields:
+              - {label: "Картинка", name: image, widget: image, required: false}
+              - {label: "Видео (необязательно)", name: video, widget: file, required: false}
+          - label: "Квадрат (два подряд встают в ряд)"
+            name: square
+            widget: object
+            fields:
+              - {label: "Картинка", name: image, widget: image, required: false}
+              - {label: "Видео (необязательно)", name: video, widget: file, required: false}
+          - label: "Текст"
+            name: text
+            widget: object
+            summary: "{{fields.text}}"
+            fields:
+              - {label: "Текст (пустая строка = новый абзац)", name: text, widget: text}
+
+  - name: site
+    label: "Сайт"
+    files:
+      - name: site
+        label: "Тексты и фото сайта"
+        file: content/site.json
+        format: json
+        fields:
+          - {label: "Имя", name: name, widget: string}
+          - {label: "Название вкладки браузера", name: title, widget: string}
+          - {label: "Описание для поиска", name: description, widget: text}
+          - {label: "Статус в шапке (пусто = скрыть)", name: status, widget: string, required: false}
+          - {label: "Фото на главной", name: avatar, widget: image}
+          - {label: "Большой заголовок на главной", name: heading, widget: text}
+          - label: "Контакты"
+            name: links
+            widget: object
+            fields:
+              - {label: "LinkedIn", name: linkedin, widget: string, required: false}
+              - {label: "Email", name: email, widget: string, required: false}
+              - {label: "Telegram", name: telegram, widget: string, required: false}
+              - {label: "CV (ссылка)", name: cv, widget: string, required: false}
+          - {label: "Заголовок списка навыков", name: skills_title, widget: string}
+          - {label: "Навыки", name: skills, widget: list, field: {label: "Навык", name: item, widget: string}}
+          - label: "Опыт работы"
+            name: jobs
+            widget: list
+            summary: "{{fields.company}}"
+            fields:
+              - {label: "Логотип", name: logo, widget: image, required: false}
+              - {label: "Компания", name: company, widget: string}
+              - {label: "Роль", name: role, widget: string}
+              - {label: "Годы", name: dates, widget: string}
+          - label: "Страница About"
+            name: about
+            widget: object
+            fields:
+              - {label: "Портрет", name: portrait, widget: image}
+              - label: "Разделы"
+                name: sections
+                widget: list
+                summary: "{{fields.title}}"
+                fields:
+                  - {label: "Заголовок", name: title, widget: string}
+                  - {label: "Иконка", name: icon, widget: select, options: [{label: "Путь", value: ease}, {label: "Глаз", value: eye}, {label: "Прогулка", value: walk}], default: ease}
+                  - {label: "Текст", name: text, widget: text}
+                  - {label: "Фото (до трёх)", name: photos, widget: list, field: {label: "Фото", name: photo, widget: image}, max: 3, required: false}
+          - label: "Страница 404"
+            name: notfound
+            widget: object
+            fields:
+              - {label: "Фото", name: avatar, widget: image, required: false}
+              - {label: "Текст", name: text, widget: text}
+              - {label: "Кнопка", name: button, widget: string}
+          - {label: "Фразы лоадера", name: loader_phrases, widget: list, field: {label: "Фраза", name: item, widget: string}}

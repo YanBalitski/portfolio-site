@@ -1,0 +1,88 @@
+{
+  "title": "Bam Dot Crack - American Mahjong",
+  "order": 1,
+  "tags": [
+    "UI/UX",
+    "Mobile",
+    "Graphic"
+  ],
+  "cover": "/img/uploads/bam-dot-crack-american-mahjong.jpg",
+  "page": true,
+  "role": [
+    "UX/UI Designer",
+    "Brand Designer"
+  ],
+  "studio": "UX Mind",
+  "year": "2026",
+  "scope": [
+    "Discovery",
+    "UX/UI",
+    "Illustrations",
+    "Motion"
+  ],
+  "industry": [],
+  "links": [
+    {
+      "label": "App Store",
+      "url": "https://apps.apple.com/us/app/bam-dot-crack-american-mahjong/id6756813525"
+    },
+    {
+      "label": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.bamdotcrack.mahjong"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "wide",
+      "video": "/img/uploads/1-video.mp4"
+    },
+    {
+      "type": "text",
+      "text": "Bam Dot Crack is a mobile game that brings American Mahjong to your phone without losing what makes it special. Play live with real players or hone your game with smart AI bots."
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/2.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/3.jpg"
+    },
+    {
+      "type": "wide",
+      "video": "/img/uploads/4-video.mp4"
+    },
+    {
+      "type": "text",
+      "text": "Researching the rules, competitors, and audience, designing logic and wireframes, creating a design concept, and designing all game screens. Creation of illustrations and design systems. After the release, I worked on phase 1 of monetization."
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/video-5.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/6.jpg"
+    },
+    {
+      "type": "wide",
+      "video": "/img/uploads/video-7.mp4"
+    },
+    {
+      "type": "square",
+      "video": "/img/uploads/8-video.mp4"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/9.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Successfully launched the game on iOS and Android, transitioning the product from concept to a live market release."
+    },
+    {
+      "type": "wide",
+      "video": "/img/uploads/b6b042ae558af99cb050a9ecaff957a9.mp4"
+    }
+  ]
+}
