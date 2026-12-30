@@ -6,16 +6,18 @@
   ],
   "cover": "/img/uploads/interpretis-an-ai-management-app.jpg",
   "page": true,
-  "role": [],
+  "role": [
+    "Brand Designer"
+  ],
   "studio": "UX Mind",
   "year": "2026",
   "scope": [
-    "Discovery",
-    "Logo",
-    "Key of visual",
-    "Tone of voice"
+    "Brand"
   ],
-  "industry": [],
+  "industry": [
+    "Artificial Intelligence",
+    "SaaS & Technology"
+  ],
   "links": [
     {
       "label": "interpretis.ai",
