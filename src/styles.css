@@ -343,3 +343,41 @@ h1 {
   .about .experience { gap: 14px; }
   .about .experience li { gap: 8px; }
 }
+
+/* Full-screen view of case pictures and videos (src/viewer.js) */
+.shot--open { cursor: zoom-in; }
+.viewer {
+  position: fixed; inset: 0; z-index: 120; overflow: hidden; background: #d9d9d9;
+  touch-action: none; overscroll-behavior: contain; -webkit-user-select: none; user-select: none;
+  opacity: 0; visibility: hidden; transition: opacity .2s, visibility 0s .2s;
+}
+.viewer.is-open { opacity: 1; visibility: visible; transition: opacity .2s; }
+.viewer__stage { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; }
+/* touch: the button follows the picture, 32px below; room is kept so that it always fits */
+.viewer__stage { flex-direction: column; pointer-events: none; }
+.viewer__media, .viewer__close { pointer-events: auto; }
+.viewer__media {
+  flex: none; position: relative; z-index: 1;
+  width: min(100vw, calc((100vh - 152px) * var(--ratio, 1)));
+  width: min(100vw, calc((100dvh - 152px) * var(--ratio, 1)));
+  aspect-ratio: var(--ratio, 1);
+}
+.viewer__media > * { display: block; width: 100%; height: 100%; object-fit: contain; -webkit-user-drag: none; }
+.viewer__media.is-back { transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+.viewer__close {
+  display: flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; margin: 32px 0 -60px;
+  border: 1px solid rgb(6 6 6 / .13); border-radius: 6px; background: var(--surface); color: var(--text);
+  font: 500 14px/22px "Inter Tight", sans-serif; white-space: nowrap; cursor: pointer;
+  transition: opacity .15s;
+}
+.viewer.is-zooming .viewer__close { opacity: 0; }
+/* mouse: the picture takes the whole height and the pointer itself becomes the button */
+@media (hover: hover) and (pointer: fine) {
+  .viewer, .viewer * { cursor: none; }
+  .viewer__media {
+    width: min(100vw, calc(100vh * var(--ratio, 1)));
+    width: min(100vw, calc(100dvh * var(--ratio, 1)));
+  }
+  .viewer__close { position: fixed; left: 0; top: 0; z-index: 2; margin: 0; pointer-events: none; opacity: 0; transition: none; }
+  .viewer__close.is-placed { opacity: 1; }
+}

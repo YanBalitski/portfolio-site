@@ -114,7 +114,7 @@ def page(title, body, current='', cls='', to_top=True):
     <a class="to-top" href="#top">{icon("chevron-left")}To the top</a>
   </footer>
 ''' if to_top else ''
-    scripts = ''.join(f'  <script src="{s}.js" defer></script>\n' for s in ('squircle', 'loader', 'top', 'video'))
+    scripts = ''.join(f'  <script src="{s}.js" defer></script>\n' for s in ('squircle', 'loader', 'top', 'video', 'viewer'))
     return f'''<!doctype html>
 <html lang="en">
 <head>
