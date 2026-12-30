@@ -16,7 +16,7 @@ PROJECTS.sort(key=lambda p: (p.get('order') or 999, p.get('title', '')))
 # Cloudflare Pages (the admin copy) refuses files over 25 MiB, so that copy takes them from the public site.
 ON_CLOUDFLARE = bool(os.environ.get('CF_PAGES'))
 CLOUDFLARE_LIMIT = 25 * 1024 * 1024
-PUBLIC_URL = 'https://yanbalitski.github.io/portfolio-site/'
+PUBLIC_URL = 'https://yanbalitski.space/'
 
 
 def too_big(path):

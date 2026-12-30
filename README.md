@@ -7,7 +7,7 @@
 
 ## Где что опубликовано
 
-- **Открытый сайт** — GitHub Pages (`.github/workflows/pages.yml`), без админки.
+- **Открытый сайт** — GitHub Pages (`.github/workflows/pages.yml`), без админки, адрес https://yanbalitski.space.
 - **Админка** — Cloudflare Pages из этого же репозитория, закрыта Cloudflare Access (код на почту).
 
 ## Один раз настроить админку
