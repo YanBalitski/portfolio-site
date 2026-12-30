@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yan Balitski — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="squircle.js" defer></script>
+  <script src="loader.js" defer></script>
+  <script src="top.js" defer></script>
+</head>
+<body id="top">
+  <div class="loader" id="loader" role="status" aria-label="Loading">
+    <div class="loader__row">
+      <svg class="loader__star" viewBox="0 0 96 96" aria-hidden="true"><path d="M51.93 7.87C51.93 23.29 51.93 31.01 54.94 36.9C57.58 42.08 61.79 46.29 66.97 48.93C72.86 51.93 80.58 51.93 96 51.93H88.13C72.71 51.93 64.99 51.93 59.1 54.94C53.92 57.58 49.71 61.79 47.07 66.97C44.07 72.86 44.07 80.58 44.07 96V88.13C44.07 72.71 44.07 64.99 41.06 59.1C38.42 53.92 34.21 49.71 29.03 47.07C23.14 44.07 15.42 44.07 0 44.07H7.87C23.29 44.07 31.01 44.07 36.9 41.06C42.08 38.42 46.29 34.21 48.93 29.03C51.93 23.14 51.93 15.42 51.93 0V7.87Z" fill="currentColor"/></svg>
+      <span class="loader__text">Drawing icons</span>
+    </div>
+    <span class="loader__percent" aria-hidden="true">0%</span>
+  </div>
+  <noscript><style>.loader{display:none}.to-top{opacity:1;visibility:visible}</style></noscript>
+  <header class="header">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-star.svg" width="28" height="28" alt="">
+      <span>Yan Balitski</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page"><img src="assets/pentagon.svg" width="18" height="18" alt="">Home</a>
+      <a href="about.html"><img src="assets/alien.svg" width="18" height="18" alt="">About</a>
+      <a href="#"><img src="assets/file-description.svg" width="18" height="18" alt="">CV</a>
+    </nav>
+    <div class="contacts">
+      <span class="status">Open to work</span>
+      <a href="#">Linkedin</a>
+      <a href="#">Email</a>
+      <a href="#">Telegram</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="avatar">
+        <img class="avatar__glow" src="assets/avatar.png" alt="">
+        <img class="avatar__photo" src="assets/avatar.png" alt="Yan Balitski">
+      </div>
+
+      <div class="skills">
+        <h2>Skills &amp; Specializations</h2>
+        <ul><li>UI/UX Design</li><li>Graphic Design</li><li>Brand Design</li><li>Web Design</li><li>Mobile Design</li><li>Design Systems</li><li>Team Management</li></ul>
+      </div>
+
+      <div class="hero__content">
+        <h1>A designer who creates products and brands from scratch, with care for how they work and how they make people feel</h1>
+
+        <ul class="experience">
+          <li>
+            <div class="logo logo--imedia"><div class="logo__shape"><div class="logo__fill"><img src="assets/imedia-mark.png" alt=""></div></div></div>
+            <div>
+              <h2>iMedia SLTNS</h2>
+              <p>UX/UI | Graphic Designer</p>
+              <p class="muted">2021 - 2022</p>
+            </div>
+          </li>
+          <li>
+            <div class="logo logo--uxmind"><div class="logo__shape"><img src="assets/uxmind-logo.png" alt=""></div></div>
+            <div>
+              <h2>UX MIND</h2>
+              <p>UX/UI | Brand Designer</p>
+              <p class="muted">2022 - 2026</p>
+            </div>
+          </li>
+          <li>
+            <div class="logo"><div class="logo__shape"><img src="assets/self-logo.png" alt=""></div></div>
+            <div>
+              <h2>Self-employment</h2>
+              <p>Independent Designer</p>
+              <p class="muted">Present</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects" aria-label="Projects">
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-bam-dot-crack.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3><a class="card__link" href="case.html">Bam Dot Crack - American Mahjong</a></h3>
+          <ul class="tags"><li>UI/UX</li><li>Mobile</li><li>Graphic</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-agaveskool.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>AgaveSkool - Agave Spirits Database</h3>
+          <ul class="tags"><li>UI/UX</li><li>Web</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-iwanto.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3><a class="card__link" href="case.html">Iwanto - Design agency</a></h3>
+          <ul class="tags"><li>UI/UX</li><li>Web</li><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-interpretis.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Interpretis - An AI management App</h3>
+          <ul class="tags"><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-kova-sonoma.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Kova Sonoma - Premium dog retreat</h3>
+          <ul class="tags"><li>UI/UX</li><li>Web</li><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-associates.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Associates in Behavioral Health, PLLC</h3>
+          <ul class="tags"><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-tactnib.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>TactNib - Targets and a Shooting Analysis App</h3>
+          <ul class="tags"><li>UI/UX</li><li>Web</li><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-hey-ze.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Hey·Zé - Design for a Soft Skincare Line</h3>
+          <ul class="tags"><li>Concept</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-euregio.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Euregio Academy Bundesverband e.V.</h3>
+          <ul class="tags"><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-hi-tech-park.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Hi Tech Park Belarus</h3>
+          <ul class="tags"><li>Brand</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-sentine.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Sentine - Fraud Detection Dashboard</h3>
+          <ul class="tags"><li>Concept</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-storing-money.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Storing Money and Executing Transaction</h3>
+          <ul class="tags"><li>Concept</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-orbit.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Orbit - Satellite Fleet Operations Dashboard</h3>
+          <ul class="tags"><li>Concept</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-sales.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Sales Analytics Dashboard</h3>
+          <ul class="tags"><li>Concept</li></ul>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card__cover"><img src="assets/cover-vault.png" alt="" loading="lazy"></div>
+        <div class="card__info">
+          <h3>Vault - Wealth Management Dashboard</h3>
+          <ul class="tags"><li>Concept</li></ul>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="to-top" href="#top">
+      <img src="assets/chevron-left.svg" width="18" height="18" alt="">
+      To the top
+    </a>
+  </footer>
+</body>
+</html>
