@@ -8,16 +8,20 @@
   ],
   "cover": "/img/uploads/iwanto--design-agency.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "UX/UI Designer",
+    "Brand Designer"
+  ],
   "studio": "UX Mind",
   "year": "2025",
   "scope": [
-    "Naming",
-    "Logo",
-    "Key of visual",
-    "Website design"
+    "Brand",
+    "Web"
   ],
-  "industry": [],
+  "industry": [
+    "Technology",
+    "Design"
+  ],
   "links": [
     {
       "label": "iwanto.vercel.app",
@@ -27,31 +31,44 @@
   "blocks": [
     {
       "type": "wide",
-      "video": "/img/uploads/01iwanto.mp4"
+      "video": "",
+      "image": "/img/uploads/01iwanto.jpg"
     },
     {
       "type": "text",
-      "text": "Iwanto is a dynamically developing creative design agency that works with clients from the USA and Europe. Specializes in creating indentical designs for brands and digital products."
+      "text": "The goal was to create a distinctive and minimal brand identity for a fast-growing creative design studio working with clients across the US and Europe."
     },
     {
       "type": "square",
+      "image": "/img/uploads/02iwanto.jpg"
+    },
+    {
+      "type": "square",
+      "video": "",
       "image": "/img/uploads/03iwanto.jpg"
     },
     {
-      "type": "square",
-      "video": "/img/uploads/02iwanto.mp4"
-    },
-    {
       "type": "wide",
-      "video": "/img/uploads/04iwanto.mp4"
+      "video": "",
+      "image": "/img/uploads/04iwanto.jpg"
+    },
+    {
+      "type": "text",
+      "text": "Every client’s ambition starts with a thought: “I want to…” I want to build a website, increase brand awareness, create something extraordinary, and so on. This is where the name Iwanto came from. It's simple, memorable, and easy to scale."
     },
     {
       "type": "square",
-      "image": "/img/uploads/05iwanto.jpg"
+      "image": "",
+      "video": "/img/uploads/05iwanto.mp4"
     },
     {
       "type": "square",
-      "video": "/img/uploads/06iwanto.mp4"
+      "video": "",
+      "image": "/img/uploads/06iwanto.jpg"
+    },
+    {
+      "type": "text",
+      "text": "The name also became the foundation for the graphic mark. The initial letters of the phrase have strong geometric qualities and a sense of movement created by their diagonal lines, which aligned well with the studio’s intended positioning. During feedback sessions, some designers also noticed that the mark resembled a spring. We saw this as an opportunity and decided to develop the idea further."
     },
     {
       "type": "wide",
@@ -59,7 +76,7 @@
     },
     {
       "type": "text",
-      "text": "The full cycle of creating a brand identity, from the name and visual language to the tone of voice. Website design and component design."
+      "text": "For smaller applications, I adapted the original mark into a circular version inspired by a tightly coiled spring."
     },
     {
       "type": "square",
@@ -70,28 +87,35 @@
       "image": "/img/uploads/09iwanto.jpg"
     },
     {
+      "type": "text",
+      "text": "The website took the visual concept even further. To keep its visual language clean and minimal, I used just two font sizes, guiding the user's attention through strong visual lines and subtle micro-elements."
+    },
+    {
       "type": "wide",
-      "image": "/img/uploads/10iwanto.jpg"
+      "image": "",
+      "video": "/img/uploads/10iwanto.mp4"
     },
     {
       "type": "square",
+      "video": "",
       "image": "/img/uploads/11iwanto.jpg"
     },
     {
       "type": "square",
-      "image": "/img/uploads/12iwanto.jpg"
-    },
-    {
-      "type": "text",
-      "text": "Iwanto gained a distinctive, cohesive identity that carries its bold character from the name and animated logo to the website. The flexible system works across formats, from favicons and avatars to brand materials, and its guidelines give the agency a solid foundation to expand the brand."
+      "image": "",
+      "video": "/img/uploads/12iwanto.mp4"
     },
     {
       "type": "wide",
-      "image": "/img/uploads/13iwanto.jpg"
+      "video": "/img/uploads/13iwanto.mp4"
+    },
+    {
+      "type": "text",
+      "text": "Iwanto developed a bold and cohesive identity that carries through every touchpoint, from its name and logo to its website. The flexible visual system works across all formats, from favicons to branded materials, while the brand guidelines provide a solid foundation for the studio's future growth."
     },
     {
       "type": "square",
-      "video": "/img/uploads/14iwanto.mp4"
+      "image": "/img/uploads/14iwanto.jpg"
     },
     {
       "type": "square",
