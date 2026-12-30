@@ -10,17 +10,19 @@
   "page": true,
   "role": [
     "UX/UI Designer",
-    "Brand Designer"
+    "Game Designer"
   ],
   "studio": "UX Mind",
   "year": "2026",
   "scope": [
-    "Discovery",
-    "UX/UI",
-    "Illustrations",
-    "Motion"
+    "Mobile",
+    "illustrations"
   ],
-  "industry": [],
+  "industry": [
+    "Gaming",
+    "Entertainment",
+    "Lifestyle"
+  ],
   "links": [
     {
       "label": "App Store",
