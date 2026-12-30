@@ -2,18 +2,24 @@
   "title": "Hi Tech Park Belarus",
   "order": 10,
   "tags": [
-    "Brand"
+    "Brand",
+    "Graphic"
   ],
   "cover": "/img/uploads/hi-tech-park-belarus.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "Graphic Designer"
+  ],
   "studio": "iMedia SLTNS",
   "year": "2022",
   "scope": [
     "Changing brand materials",
     "Creating new assets"
   ],
-  "industry": [],
+  "industry": [
+    "Technology",
+    "Business & Innovation"
+  ],
   "links": [
     {
       "label": "imedia.by/portfolio/htp/",
