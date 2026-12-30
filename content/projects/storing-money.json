@@ -6,13 +6,18 @@
   ],
   "cover": "/img/uploads/storing-money-and-executing-transaction.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "UX/UI Designer"
+  ],
   "studio": "At home",
   "year": "2026",
   "scope": [
-    "Mobile app design"
+    "Mobile"
   ],
-  "industry": [],
+  "industry": [
+    "Fintech",
+    "Digital Banking"
+  ],
   "links": [
     {
       "label": "dribbble shot",
