@@ -122,6 +122,13 @@ def page(title, body, current='', cls='', to_top=True):
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{esc(title)}</title>
   <meta name="description" content="{esc(SITE.get("description"))}">
+  <meta property="og:title" content="{esc(title)}">
+  <meta property="og:description" content="{esc(SITE.get("description"))}">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="32.png">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;800&display=swap" rel="stylesheet">
@@ -284,7 +291,7 @@ def build():
     shutil.rmtree('dist', ignore_errors=True)
     for folder in ('assets', 'img', 'admin'):
         shutil.copytree(folder, f'dist/{folder}')
-    for f in glob.glob('src/*'):
+    for f in glob.glob('src/*') + glob.glob('favicon/*'):
         shutil.copy(f, 'dist/')
     pages = {'index.html': home(), 'about.html': about(), '404.html': not_found()}
     pages.update({f'case-{p["slug"]}.html': case(p) for p in PROJECTS if p.get('page')})
