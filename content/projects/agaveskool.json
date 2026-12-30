@@ -7,15 +7,19 @@
   ],
   "cover": "/img/uploads/agaveskool-agave-spirits-database.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "UX/UI Designer"
+  ],
   "studio": "UX Mind",
   "year": "2026",
   "scope": [
-    "Discovery",
-    "Website redesign",
-    "Mobile version"
+    "Brand",
+    "Web"
   ],
-  "industry": [],
+  "industry": [
+    "Education",
+    "Spirits & Beverages"
+  ],
   "links": [
     {
       "label": "agaveskool.com",
@@ -29,63 +33,94 @@
     },
     {
       "type": "text",
-      "text": "AgaveSkool is a platform for discovering agave spirits and learning how to enjoy them, with a catalog of labels and brands, community reviews and video education. The client needed a clear, premium redesign of an existing site with monetization built in."
+      "text": "AgaveSkool is a platform for agave spirits, combining a product catalog, brand profiles, community reviews and educational videos. The goal was to transform an unfinished website into a cohesive, premium platform."
     },
     {
       "type": "square",
-      "image": "/img/uploads/2-agaveskool.jpg"
+      "image": "/img/uploads/2-agaveskool-video.jpg"
     },
     {
       "type": "square",
-      "image": "/img/uploads/3-agaveskool-video.jpg"
+      "image": "/img/uploads/3-agaveskool.jpg"
+    },
+    {
+      "type": "text",
+      "text": "I led the redesign from product analysis to final desktop and mobile designs, creating a unified experience that connects discovery, education and community while supporting the business goals."
     },
     {
       "type": "wide",
       "image": "/img/uploads/4-agaveskool.jpg"
     },
     {
-      "type": "square",
-      "video": "/img/uploads/5-agaveskool.mp4"
-    },
-    {
-      "type": "square",
-      "image": "/img/uploads/6-agaveskool.jpg"
-    },
-    {
       "type": "text",
-      "text": "I covered the full design cycle, from UX review to desktop and mobile UI, a design system and developer documentation."
+      "text": "After reviewing competitors, the existing website and both business and user goals, I proposed a new page structure, section hierarchy and content organization to improve navigation and clarify key user journeys."
     },
     {
       "type": "wide",
-      "image": "/img/uploads/7-agaveskool.jpg"
+      "image": "",
+      "video": "/img/uploads/5-agaveskool.mp4"
+    },
+    {
+      "type": "text",
+      "text": "With thousands of labels in the catalog, effective filtering was essential. I designed a detailed filtering system and introduced clear visual priorities for premium brands, which represent the platform's primary revenue source."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/6-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "image": "",
+      "video": "/img/uploads/7-agaveskool.mp4"
     },
     {
       "type": "square",
       "image": "/img/uploads/8-agaveskool.jpg"
     },
     {
-      "type": "square",
+      "type": "wide",
+      "video": "",
       "image": "/img/uploads/9-agaveskool.jpg"
     },
     {
-      "type": "wide",
-      "image": "/img/uploads/10-agaveskool.jpg"
+      "type": "text",
+      "text": "The visual direction combines Mexican cultural influences with a minimal, content-focused aesthetic. After exploring initial concepts, I stepped back to moodboards to find the right visual direction, eventually pairing expressive serif headlines with neutral typography and generous whitespace."
     },
     {
-      "type": "text",
-      "text": "According to the founders' studio, Mako Digital, the launched platform shows +200% organic traffic, +150% event signups and 8,800+ labels catalogued. These results belong to the whole product, not to design alone."
+      "type": "square",
+      "image": "/img/uploads/10-agaveskool.jpg"
     },
     {
       "type": "square",
       "image": "/img/uploads/11-agaveskool.jpg"
     },
     {
+      "type": "wide",
+      "video": "/img/uploads/12-agaveskool.mp4"
+    },
+    {
+      "type": "text",
+      "text": "I designed the complete desktop and mobile experience, supported by a design system, interactive prototype and developer documentation."
+    },
+    {
       "type": "square",
-      "image": "/img/uploads/12-agaveskool.jpg"
+      "image": "/img/uploads/13-agaveskool.jpg"
+    },
+    {
+      "type": "square",
+      "image": "/img/uploads/14-agaveskool-video.jpg"
     },
     {
       "type": "wide",
-      "video": "/img/uploads/13-agaveskool.mp4"
+      "image": "/img/uploads/15-agaveskool.jpg"
+    },
+    {
+      "type": "text",
+      "text": "The client handled development and launched the platform, which has since achieved +200% organic traffic, +150% event signups and 8,800+ catalogued labels, according to Mako Digital."
+    },
+    {
+      "type": "wide",
+      "image": "/img/uploads/16-agaveskool.jpg"
     }
   ]
 }
