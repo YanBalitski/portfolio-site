@@ -6,15 +6,18 @@
   ],
   "cover": "/img/uploads/orbit-satellite-fleet-operations-dashboard.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "UX/UI Designer"
+  ],
   "studio": "DIGI.CO",
   "year": "2026",
   "scope": [
-    "Creating an idea",
-    "SaaS Design",
-    "Animation"
+    "Web"
   ],
-  "industry": [],
+  "industry": [
+    "Aerospace",
+    "Telecommunications"
+  ],
   "links": [
     {
       "label": "dribbble shot",
