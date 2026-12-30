@@ -8,16 +8,20 @@
   ],
   "cover": "/img/uploads/kova-sonoma-premium-dog-retreat.jpg",
   "page": true,
-  "role": [],
+  "role": [
+    "UI/UX Designer",
+    "Brand Designer"
+  ],
   "studio": "UX Mind",
   "year": "2026",
   "scope": [
-    "Logo",
-    "Key of visual",
-    "Website redesign",
-    "Mobile version"
+    "Brand",
+    "Website redesign"
   ],
-  "industry": [],
+  "industry": [
+    "Pet Care",
+    "Hospitality"
+  ],
   "links": [
     {
       "label": "kovasonoma.com",
