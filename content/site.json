@@ -49,9 +49,9 @@
         "icon": "ease",
         "text": "I've spent the past six years designing digital products and building brands, but my path here wasn't a straight line: I’ve worked as a lawyer, a physical education teacher, and a pizza delivery guy.",
         "photos": [
-          "/img/uploads/avatar-2.jpg",
+          "/img/uploads/avatar.jpg",
           "/img/uploads/avatar-1.jpg",
-          "/img/uploads/avatar.jpg"
+          "/img/uploads/avatar-2.jpg"
         ]
       },
       {
@@ -59,8 +59,8 @@
         "icon": "eye",
         "text": "I believe good design comes from loving what you do and caring about the people you do it for.",
         "photos": [
-          "/img/uploads/vwvwvwvw01.jpg",
-          "/img/uploads/vwvwvwvw02.jpg"
+          "/img/uploads/vwvwvwvw02.jpg",
+          "/img/uploads/vwvwvwvw01.jpg"
         ]
       },
       {
@@ -68,8 +68,8 @@
         "icon": "walk",
         "text": "You'll find me at the gym, exploring new places down to the smallest detail, spending time with my wife walking my Chihuahua, Bonya, or reading a book I know nothing about.",
         "photos": [
-          "/img/uploads/01.webp",
-          "/img/uploads/04.webp"
+          "/img/uploads/04.webp",
+          "/img/uploads/01.webp"
         ]
       }
     ]
