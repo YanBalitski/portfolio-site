@@ -151,7 +151,7 @@ def skills():
 
 def experience():
     items = ''.join(
-        f'<li style="--o:{-i}"><div class="logo"><div class="logo__shape">{img(j.get("logo"), "", False)}</div></div>'
+        f'<li style="--o:{-i}"><div class="logo{" logo--light" if "imedia" in (j.get("logo") or "") else ""}"><div class="logo__shape">{img(j.get("logo"), "", False)}</div></div>'
         f'<div><h2>{esc(j.get("company"))}</h2><p>{esc(j.get("role"))}</p><p class="muted">{esc(j.get("dates"))}</p></div></li>'
         for i, j in enumerate(SITE.get('jobs') or []))
     return f'<ul class="experience">{items}</ul>'
