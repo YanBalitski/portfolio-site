@@ -6,16 +6,18 @@
   ],
   "cover": "/img/uploads/euregio-academy-bundesverband-e.v..jpg",
   "page": true,
-  "role": [],
+  "role": [
+    "Brand Designer"
+  ],
   "studio": "UX Mind",
   "year": "2025",
   "scope": [
-    "Discovery",
-    "Logo",
-    "Key of visual",
-    "Tone of voice"
+    "Brand"
   ],
-  "industry": [],
+  "industry": [
+    "Healthcare",
+    "Nonprofit"
+  ],
   "links": [
     {
       "label": "euregio-bundesverband.org",
