@@ -30,7 +30,7 @@ collections:
       - {label: "Место на главной (1 = первый)", name: order, widget: number, value_type: int, min: 1, default: 1}
       - {label: "Теги на карточке", name: tags, widget: list, field: {label: "Тег", name: tag, widget: string}, required: false}
       - {label: "Обложка (377 x 280)", name: cover, widget: image, required: false}
-      - {label: "Открывать страницу кейса", name: page, widget: boolean, default: false, hint: "Выключено: карточка без ссылки."}
+      - {label: "Открывать страницу кейса", name: page, widget: boolean, default: false, hint: "Выключено: карточка без ссылки, при наведении «Coming Soon»."}
       - {label: "Роль", name: role, widget: list, field: {label: "Строка", name: item, widget: string}, required: false}
       - {label: "Студия (Where)", name: studio, widget: string, required: false}
       - {label: "Год (When)", name: year, widget: string, required: false}

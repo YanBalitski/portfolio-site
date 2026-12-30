@@ -114,7 +114,7 @@ def page(title, body, current='', cls='', to_top=True):
     <a class="to-top" href="#top">{icon("chevron-left")}To the top</a>
   </footer>
 ''' if to_top else ''
-    scripts = ''.join(f'  <script src="{s}.js" defer></script>\n' for s in ('squircle', 'loader', 'top', 'video', 'viewer'))
+    scripts = ''.join(f'  <script src="{s}.js" defer></script>\n' for s in ('squircle', 'loader', 'top', 'video', 'viewer', 'tooltip'))
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -166,7 +166,8 @@ def card(p):
     if p.get('page'):
         title = f'<a class="card__link" href="{file_of(p)}">{title}</a>'
     tags = ''.join(f'<li>{esc(t)}</li>' for t in p.get('tags') or [])
-    return f'''      <article class="card">
+    tip = 'View Details' if p.get('page') else 'Coming Soon'
+    return f'''      <article class="card" data-tip="{tip}">
         <div class="card__cover">{img(p.get("cover"))}</div>
         <div class="card__info"><h3>{title}</h3><ul class="tags">{tags}</ul></div>
       </article>
