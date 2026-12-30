@@ -76,7 +76,7 @@ h1 {
 .logo { width: 48px; height: 48px; filter: drop-shadow(0 8px 6px rgb(0 0 0 / .24)); }
 .logo__shape { width: 100%; height: 100%; overflow: hidden; border-radius: 12px; }
 .logo img { width: 100%; height: 100%; object-fit: cover; }
-.logo--imedia { filter: drop-shadow(0 6px 9px rgb(0 0 0 / .05)); }
+.logo--imedia { filter: drop-shadow(0 6px 9px rgb(0 0 0 / .025)); }
 .logo--imedia .logo__shape { padding: 1px; background: #d2d3d4; }
 .logo__fill { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: 11px; background: #e6e7e8; }
 .logo--imedia img {
@@ -175,7 +175,7 @@ h1 {
     column-gap: 20px; align-items: start;
   }
   .avatar, .skills { position: static; width: auto; }
-  .avatar { grid-area: avatar; position: relative; width: 81px; }
+  .avatar { grid-area: avatar; position: relative; top: 0; left: 0; width: 81px; }
   .hero__content { display: contents; }
   h1, .case h1, .other h2 { font-size: 40px; }
   .hero h1 { grid-area: title; width: auto; min-height: 0; margin: 40px 0 80px; }
@@ -233,7 +233,7 @@ h1 {
 
 /* About */
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.about { position: relative; padding-top: 28px; }
+.about { position: relative; padding-top: 28px; overflow-x: clip; }
 .avatar--big { position: relative; top: 0; left: 0; margin-left: var(--column); width: 234px; height: 321px; }
 .avatar--big img { border-radius: 62px; }
 .avatar--big img.avatar__glow { top: 32px; filter: blur(25px); }
@@ -260,7 +260,9 @@ h1 {
 .cluster--1 { top: 50px; height: 214px; }
 .cluster--2 { top: 24px; }
 .cluster--3 { top: 138px; }
-.cluster__ghost { position: absolute; inset: 0; transform: translateY(10px); filter: blur(12px); opacity: .6; }
+/* the blurred layer is larger than the photos so that the shadow is never cut at its edges (Safari) */
+.cluster__ghost { position: absolute; inset: -60px; transform: translateY(10px); filter: blur(12px); opacity: .6; }
+.cluster__ghost .photo { margin: 60px 0 0 60px; }
 .photo { position: absolute; display: block; width: 81px; height: 111px; overflow: hidden; border-radius: 22.78px; background: var(--surface); }
 .photo img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
 .p1a { left: 69px; top: 28px; }
@@ -299,7 +301,7 @@ h1 {
   .about__content { width: 100%; margin: 40px 0 0; }
   .about section { max-width: none; }
   .about section p { font-size: 40px; }
-  .cluster { position: relative; top: 0; right: auto; }
+  .cluster { position: relative; top: 0; right: auto; margin-top: 40px; }
   .cluster--1 { left: min(101px, calc(100% - 150px)); }
   .cluster--2, .cluster--3 { left: min(82px, calc(100% - 150px)); }
   .about__aside { display: contents; }
