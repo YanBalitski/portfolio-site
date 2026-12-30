@@ -48,13 +48,20 @@
         "title": "My past",
         "icon": "ease",
         "text": "I've spent the past six years designing digital products and building brands, but my path here wasn't a straight line: I’ve worked as a lawyer, a physical education teacher, and a pizza delivery guy.",
-        "photos": []
+        "photos": [
+          "/img/uploads/avatar-2.jpg",
+          "/img/uploads/avatar-1.jpg",
+          "/img/uploads/avatar.jpg"
+        ]
       },
       {
         "title": "My vision",
         "icon": "eye",
         "text": "I believe good design comes from loving what you do and caring about the people you do it for.",
-        "photos": []
+        "photos": [
+          "/img/uploads/vwvwvwvw01.jpg",
+          "/img/uploads/vwvwvwvw02.jpg"
+        ]
       },
       {
         "title": "Outside of design",
