@@ -283,7 +283,8 @@ def not_found():
 '''
     out = page(f'404 — {SITE["name"]}', body, cls='page-404', to_top=False)
     # the address of a missing page can be any depth, so the paths start at the root
-    return re.sub(r'((?:src|href)=")(?!https?:|mailto:|#|/)', r'\1/', out)
+    base = os.environ.get('BASE_PATH', '').rstrip('/') + '/'
+    return re.sub(r'((?:src|href)=")(?!https?:|mailto:|#|/)', lambda m: m.group(1) + base, out)
 
 
 def build():

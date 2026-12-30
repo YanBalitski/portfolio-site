@@ -3,18 +3,20 @@
 - `content/` — все тексты: `site.json` и по файлу на каждый кейс.
 - `img/` — картинки и видео, загрузки из админки попадают в `img/uploads/`.
 - `build.py` собирает сайт в `dist/`. Оформление лежит в `src/`, иконки в `assets/`.
-- Админка: `адрес-сайта/admin` (Decap CMS). Каждое сохранение делает коммит, и Cloudflare пересобирает сайт.
+- Админка: `адрес-сайта/admin` (Decap CMS). Каждое сохранение делает коммит, и оба сайта пересобираются.
 
-## Один раз настроить
+## Где что опубликовано
 
-1. **Cloudflare:** Workers & Pages → Create → Pages → Connect to Git → `portfolio-site`.
-   Build command `python3 build.py`, output directory `dist`.
-   Переменная `SITE_URL` = адрес нового сайта, например `https://имя-проекта.pages.dev`.
-2. **GitHub:** Settings → Developer settings → OAuth Apps → New OAuth App.
-   Homepage URL = `SITE_URL`, Authorization callback URL = `SITE_URL/api/callback`.
-3. **Cloudflare:** в проекте Settings → Variables and secrets добавить `GITHUB_CLIENT_ID` и
-   `GITHUB_CLIENT_SECRET` из этого приложения, затем Retry deployment.
-4. Открыть `SITE_URL/admin` и войти через GitHub.
+- **Открытый сайт** — GitHub Pages (`.github/workflows/pages.yml`), без админки.
+- **Админка** — Cloudflare Pages из этого же репозитория, закрыта Cloudflare Access (код на почту).
+
+## Один раз настроить админку
+
+1. Cloudflare Pages: проект из `portfolio-site`, команда `python3 build.py`, папка `dist`.
+2. Cloudflare Access: приложение на домен проекта (и `*.` поддомены), доступ только по вашей почте.
+3. GitHub → Settings → Developer settings → OAuth Apps → New:
+   Homepage URL = адрес проекта, callback URL = адрес проекта + `/api/callback`.
+4. В Cloudflare добавить переменные `SITE_URL`, `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, затем Retry deployment.
 
 ## Проверить на компьютере
 
