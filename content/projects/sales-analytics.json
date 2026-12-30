@@ -6,14 +6,18 @@
   ],
   "cover": "/img/uploads/sales-analytics-dashboard.webp",
   "page": true,
-  "role": [],
+  "role": [
+    "UX/UI Designer"
+  ],
   "studio": "DIGI.CO",
   "year": "2026",
   "scope": [
-    "SaaS Design",
-    "Animation"
+    "Web"
   ],
-  "industry": [],
+  "industry": [
+    "Business Intelligence",
+    "Data Analytics"
+  ],
   "links": [],
   "blocks": [
     {
